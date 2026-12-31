@@ -609,21 +609,21 @@ section{ position:relative; }
 }
 
 /* ---------- Per-volume accents (match each cover) ---------- */
-.books__grid .book:nth-child(1){ --accent: 236,208,150; }
-.books__grid .book:nth-child(2){ --accent: 150,34,56; }
-.books__grid .book:nth-child(3){ --accent: 205,112,34; }
-.books__grid .book:nth-child(4){ --accent: 196,170,110; }
-.books__grid .book:nth-child(5){ --accent: 34,138,150; }
-.books__grid .book:nth-child(6){ --accent: 214,120,44; }
+.books__grid .book:nth-child(1){ --accent: 236,208,150; --accent-text: #ecd096; }
+.books__grid .book:nth-child(2){ --accent: 150,34,56; --accent-text: #f08a9a; }
+.books__grid .book:nth-child(3){ --accent: 205,112,34; --accent-text: #f2a45a; }
+.books__grid .book:nth-child(4){ --accent: 196,170,110; --accent-text: #dcc58e; }
+.books__grid .book:nth-child(5){ --accent: 34,138,150; --accent-text: #62c9d4; }
+.books__grid .book:nth-child(6){ --accent: 214,120,44; --accent-text: #f4a66a; }
 .book__stage::before{
   content:""; position:absolute; inset: 4% 2% 6%;
   background: radial-gradient(ellipse 60% 55% at 50% 52%, rgba(var(--accent,200,164,93),.42), rgba(var(--accent,200,164,93),.12) 55%, transparent 75%);
   filter: blur(18px);
-  opacity:.75; z-index:0;
+  opacity:.95; z-index:0;
   transition: opacity .8s ease;
 }
 .book:hover .book__stage::before{ opacity:1; }
-.book__roman{ color: rgb(var(--accent,200,164,93)) !important; }
+.book__roman{ color: var(--accent-text, var(--gold)) !important; }
 .book__title::after{
   content:""; display:block; width:44px; height:2px; margin:14px auto 0;
   background: rgb(var(--accent,200,164,93)); opacity:.85;
