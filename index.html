@@ -920,6 +920,40 @@ section{ position:relative; }
   color: rgba(244,239,230,.8);
 }
 
+
+/* =========================================================
+   LIGHT (PARCHMENT) SECTIONS — text-heavy chapters
+   ========================================================= */
+.theme-light{
+  --gold:#8f6a1e; --ivory:#2a1810;
+  color:#2a1810;
+}
+.theme-light.about{ background: linear-gradient(180deg,#f7eedd 0%,#efe2c8 100%); }
+.theme-light.philosophy{
+  background: radial-gradient(ellipse 60% 70% at 50% 35%, rgba(255,255,255,.55), transparent 65%), #f2e7d0;
+}
+.theme-light.testimonials{ background: linear-gradient(180deg,#efe2c8 0%,#f7eedd 100%); }
+.theme-light.shipping{ background: linear-gradient(180deg,#f7eedd 0%,#ecdcbd 100%); }
+.theme-light .section-mark .num{ color: rgba(143,106,30,.75); }
+.theme-light .section-lede,
+.theme-light .about__col p,
+.theme-light .about__principles p,
+.theme-light .philosophy__col p,
+.theme-light .shipping__notes p{ color: rgba(42,24,16,.82); }
+.theme-light .about__col p::first-letter{ color:#7d2632; }
+.theme-light .about__pull{ border-left-color:#7d2632; }
+.theme-light .philosophy__title strong{ color:#7d2632; }
+.theme-light .philosophy__col h5,
+.theme-light .about__principles li,
+.theme-light .shipping__strip,
+.theme-light .shipping__cell{ border-color: rgba(143,106,30,.32); }
+.theme-light .t-card{ background: rgba(255,255,255,.6); border-color: rgba(143,106,30,.3); box-shadow: 0 18px 40px rgba(60,35,15,.08); }
+.theme-light .t-card:hover{ background:#fff; border-color: rgba(143,106,30,.6); }
+.theme-light .t-card::before{ color:#7d2632; }
+.theme-light .t-card cite small{ color: rgba(42,24,16,.6); }
+.theme-light .shipping__cell small{ color: rgba(125,38,50,.85); }
+.theme-light .divider-gold span{ background: linear-gradient(90deg,transparent,#8f6a1e,transparent); }
+
 /* =========================================================
    COUNTER
    ========================================================= */
@@ -1579,7 +1613,7 @@ section{ position:relative; }
 
 
 <!-- ================= ABOUT THE ANTHOLOGY ================= -->
-<section class="about" id="anthology">
+<section class="theme-light about" id="anthology">
   <div class="wrap">
     <div class="section-mark reveal"><span class="num">I.</span> About the Anthology</div>
     <h2 class="section-title reveal">A classified heritage archive of <em>Hindi film music</em> — preserved as literature, presented as a museum.</h2>
@@ -1717,7 +1751,7 @@ section{ position:relative; }
 
 
 <!-- ================= PHILOSOPHY ================= -->
-<section class="philosophy">
+<section class="theme-light philosophy">
   <div class="philosophy__inner">
     <div class="section-mark reveal" style="justify-content:center;">
       <span class="num">III.</span> The Editorial Philosophy
@@ -1910,7 +1944,7 @@ section{ position:relative; }
 
 
 <!-- ================= TESTIMONIALS ================= -->
-<section class="testimonials">
+<section class="theme-light testimonials">
   <div class="wrap">
     <div class="testimonials__head">
       <div class="section-mark reveal"><span class="num">VII.</span> Critical Praise</div>
@@ -1971,7 +2005,7 @@ section{ position:relative; }
 
 
 <!-- ================= SHIPPING ================= -->
-<section class="shipping">
+<section class="theme-light shipping">
   <div class="wrap">
     <div class="shipping__head">
       <div class="section-mark reveal" style="justify-content:center;">
