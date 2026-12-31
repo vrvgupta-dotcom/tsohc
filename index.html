@@ -900,60 +900,6 @@ section{ position:relative; }
 }
 
 /* =========================================================
-   BOOK VII
-   ========================================================= */
-.book7{
-  position:relative;
-  padding: clamp(120px, 14vw, 200px) 0;
-  background:
-    linear-gradient(120deg, #2c1810 0%, #07111f 50%, #0a1e2a 100%);
-  overflow:hidden;
-}
-.book7::before{
-  content:""; position:absolute; inset:0;
-  background:
-    radial-gradient(circle at 20% 30%, rgba(200,164,93,.15), transparent 40%),
-    radial-gradient(circle at 80% 70%, rgba(46,162,224,.12), transparent 40%);
-  pointer-events:none;
-}
-.book7__grid{
-  display:grid;
-  grid-template-columns: 1fr 1fr;
-  gap: clamp(40px, 6vw, 96px);
-  align-items: center;
-}
-@media (max-width: 900px){ .book7__grid{ grid-template-columns: 1fr; } }
-.book7__media{
-  aspect-ratio: 3/4;
-  position:relative;
-  display:grid; place-items:center;
-}
-.book7__media img{
-  max-width:84%; max-height:100%;
-  filter: drop-shadow(0 50px 50px rgba(0,0,0,.7));
-  transform: rotate(-3deg);
-  transition: transform 1.6s cubic-bezier(.2,.7,.2,1);
-}
-.book7__media:hover img{ transform: rotate(0deg); }
-.book7__split{
-  position:absolute; inset:0; pointer-events:none;
-  background:
-    linear-gradient(110deg, rgba(200,164,93,.2) 0%, transparent 49%, transparent 51%, rgba(120,200,255,.12) 100%);
-  mix-blend-mode: screen;
-}
-.book7__copy h2 em{ color: var(--gold); }
-.book7__quote{
-  margin-top: 36px;
-  font-family: var(--serif-editorial);
-  font-style: italic;
-  font-size: 22px;
-  line-height: 1.5;
-  color: rgba(244,239,230,.85);
-  padding-left: 24px;
-  border-left: 2px solid var(--gold);
-}
-
-/* =========================================================
    COUNTER
    ========================================================= */
 .counter{
@@ -1749,38 +1695,11 @@ section{ position:relative; }
 </section>
 
 
-<!-- ================= BOOK VII ================= -->
-<section class="book7" id="book-vii">
-  <div class="wrap">
-    <div class="book7__grid">
-      <div class="book7__media reveal">
-        <img src="images/book-7.jpg" alt="Book VII — The Distant Soul of Hindi Film Music"/>
-        <div class="book7__split" aria-hidden="true"></div>
-      </div>
-      <div class="book7__copy reveal reveal--delay-1">
-        <div class="section-mark"><span class="num">III.</span> A Seventh Chapter</div>
-        <h2 class="section-title">Book VII — <em>The Distant Soul</em> of Hindi Film Music</h2>
-        <p class="section-lede" style="color:rgba(244,239,230,.78);">
-          A reflective journey through the changing eras of Hindi film music — from
-          Lata Mangeshkar, Mohd. Rafi, Mukesh, Talat Mahmood, Hemant Kumar and Geeta Dutt
-          to the studios, streams and algorithms of today. Included exclusively with the
-          Collector's Edition; never sold on its own.
-        </p>
-        <blockquote class="book7__quote">
-          “Music changes. Times change. But what was once close to the soul often
-          stays… somewhere distant.”
-        </blockquote>
-      </div>
-    </div>
-  </div>
-</section>
-
-
 <!-- ================= PHILOSOPHY ================= -->
 <section class="philosophy">
   <div class="philosophy__inner">
     <div class="section-mark reveal" style="justify-content:center;">
-      <span class="num">IV.</span> The Editorial Philosophy
+      <span class="num">III.</span> The Editorial Philosophy
     </div>
     <h2 class="philosophy__title reveal">
       One Song.<br/>One Immortality.
@@ -1822,7 +1741,7 @@ section{ position:relative; }
   <div class="wrap">
 
     <div class="editions__head">
-      <div class="section-mark reveal"><span class="num">V.</span> The Editions</div>
+      <div class="section-mark reveal"><span class="num">IV.</span> The Editions</div>
       <h2 class="section-title reveal">Two ways to <em>own</em> the anthology.</h2>
       <p class="section-lede reveal reveal--delay-1" style="margin: 0 auto;">
         Curated, archival, and held to a single standard of presentation. The anthology
@@ -1928,7 +1847,7 @@ section{ position:relative; }
   <div class="wrap">
     <div class="kindle__intro">
       <div class="reveal">
-        <div class="section-mark"><span class="num">VI.</span> Begin Here</div>
+        <div class="section-mark"><span class="num">V.</span> Begin Here</div>
         <h2 class="section-title">The Kindle <em>Sampler</em></h2>
       </div>
       <p class="section-lede reveal reveal--delay-1" style="color:rgba(244,239,230,.78);">
@@ -1952,7 +1871,7 @@ section{ position:relative; }
 <section class="counter" id="allocation">
   <div class="wrap">
     <div class="section-mark reveal" style="justify-content:center;">
-      <span class="num">VII.</span> The Allocation
+      <span class="num">VI.</span> The Allocation
     </div>
     <h2 class="section-title reveal">A limited edition, <em>literally</em>.</h2>
     <p class="section-lede reveal reveal--delay-1" style="margin:0 auto;">
@@ -1973,7 +1892,7 @@ section{ position:relative; }
 <section class="testimonials">
   <div class="wrap">
     <div class="testimonials__head">
-      <div class="section-mark reveal"><span class="num">VIII.</span> Critical Praise</div>
+      <div class="section-mark reveal"><span class="num">VII.</span> Critical Praise</div>
       <h2 class="section-title reveal">A heritage archive, disguised as <em>literature</em>.</h2>
     </div>
 
@@ -2009,7 +1928,7 @@ section{ position:relative; }
         </div>
       </div>
       <div class="legacy__body reveal reveal--delay-1">
-        <div class="section-mark"><span class="num">IX.</span> Cultural Legacy</div>
+        <div class="section-mark"><span class="num">VIII.</span> Cultural Legacy</div>
         <h2 class="section-title">For the <em>libraries</em> we hope to leave behind.</h2>
         <p class="legacy__pull">
           “Music fades. The shellac cracks. The radio dies. The page,
@@ -2035,7 +1954,7 @@ section{ position:relative; }
   <div class="wrap">
     <div class="shipping__head">
       <div class="section-mark reveal" style="justify-content:center;">
-        <span class="num">X.</span> Worldwide Shipping
+        <span class="num">IX.</span> Worldwide Shipping
       </div>
       <h2 class="section-title reveal">Delivered with the <em>care</em> of an acquisition.</h2>
     </div>
