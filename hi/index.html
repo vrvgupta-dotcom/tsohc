@@ -1957,32 +1957,11 @@ html[lang="hi"] *{ font-style: normal !important; }
 </section>
 
 
-<!-- ================= COUNTER / ALLOCATION ================= -->
-<section class="counter" id="allocation">
-  <div class="wrap">
-    <div class="section-mark reveal" style="justify-content:center;">
-      <span class="num">VI.</span> आवंटन
-    </div>
-    <h2 class="section-title reveal">सचमुच <em>सीमित</em> संस्करण।</h2>
-    <p class="section-lede reveal reveal--delay-1" style="margin:0 auto;">
-      संग्राहक संस्करण विश्वभर में केवल 2,000 क्रमांकित प्रतियों तक सीमित है — सदा के लिए।
-      एक बार जो क्रमांक ले लिया गया, वह दोबारा जारी नहीं होगा।
-    </p>
-    <div class="counter__plate reveal reveal--delay-2">
-      <div class="counter__label">शेष प्रतियाँ</div>
-      <div class="counter__display"><span id="counter-num">1384</span><span class="of">2,000 में से</span></div>
-      <p class="counter__caption">संग्राहक संस्करण · पहले चरण का आवंटन</p>
-      <div class="counter__bar"><span id="counter-bar"></span></div>
-    </div>
-  </div>
-</section>
-
-
 <!-- ================= TESTIMONIALS ================= -->
 <section class="theme-light testimonials">
   <div class="wrap">
     <div class="testimonials__head">
-      <div class="section-mark reveal"><span class="num">VII.</span> समीक्षकों की दृष्टि</div>
+      <div class="section-mark reveal"><span class="num">VI.</span> समीक्षकों की दृष्टि</div>
       <h2 class="section-title reveal">साहित्य के वेश में एक <em>धरोहर-अभिलेख</em>।</h2>
     </div>
 
@@ -2018,7 +1997,7 @@ html[lang="hi"] *{ font-style: normal !important; }
         </div>
       </div>
       <div class="legacy__body reveal reveal--delay-1">
-        <div class="section-mark"><span class="num">VIII.</span> सांस्कृतिक धरोहर</div>
+        <div class="section-mark"><span class="num">VII.</span> सांस्कृतिक धरोहर</div>
         <h2 class="section-title">उन <em>पुस्तकालयों</em> के लिए, जो हम पीछे छोड़ना चाहते हैं।</h2>
         <p class="legacy__pull">
           “संगीत मद्धम पड़ जाता है। रेकॉर्ड चटक जाते हैं। रेडियो बंद हो जाता है।
@@ -2044,7 +2023,7 @@ html[lang="hi"] *{ font-style: normal !important; }
   <div class="wrap">
     <div class="shipping__head">
       <div class="section-mark reveal" style="justify-content:center;">
-        <span class="num">IX.</span> विश्वभर में शिपिंग
+        <span class="num">VIII.</span> विश्वभर में शिपिंग
       </div>
       <h2 class="section-title reveal">किसी बहुमूल्य अधिग्रहण जैसी <em>सावधानी</em> से पहुँचाया गया।</h2>
     </div>
@@ -2179,32 +2158,6 @@ const io = new IntersectionObserver((entries) => {
 
 document.querySelectorAll('.reveal:not(.is-in)').forEach(el => io.observe(el));
 
-/* ---------- live counter (gentle, restrained) ---------- */
-(() => {
-  const numEl = document.getElementById('counter-num');
-  const barEl = document.getElementById('counter-bar');
-  if (!numEl) return;
-
-  // Seed based on calendar day so it drifts naturally without spiking.
-  const TOTAL = 2000;
-  const SEED  = 1384;
-  const day = Math.floor((Date.now() - new Date('2026-05-01').getTime()) / 86400000);
-  let remaining = Math.max(180, SEED - day * 2);
-
-  const paint = () => {
-    numEl.textContent = remaining;
-    barEl.style.width = ((TOTAL - remaining) / TOTAL * 100).toFixed(2) + '%';
-  };
-  paint();
-
-  // very gentle drift while the page is open
-  setInterval(() => {
-    if (Math.random() < 0.18 && remaining > 180) {
-      remaining -= 1;
-      paint();
-    }
-  }, 9000);
-})();
 </script>
 
 </body>

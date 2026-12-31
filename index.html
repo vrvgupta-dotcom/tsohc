@@ -6,6 +6,8 @@
 <title>Timeless Songs of Hindi Cinema — A Heritage Anthology</title>
 <meta name="description" content="A six-volume heritage anthology preserving the songs, voices, lyricists and composers of Hindi film music as literature. Signature and Collector's Editions, limited to 2,000 numbered copies worldwide." />
 <meta property="og:type" content="website" />
+<link rel="alternate" hreflang="en" href="https://tsohc.yatendrachandra.in/" />
+<link rel="alternate" hreflang="hi" href="https://tsohc.yatendrachandra.in/hi/" />
 <meta property="og:title" content="Timeless Songs of Hindi Cinema — A Heritage Anthology" />
 <meta property="og:description" content="Six volumes. One musical civilization. A classified heritage archive of Hindi film music, preserved as literature, presented as a museum." />
 <meta property="og:image" content="images/box-1.jpg" />
@@ -1560,6 +1562,7 @@ section{ position:relative; }
     <a href="#editions">Editions</a>
     <a href="#kindle">Samplers</a>
     <a href="#legacy">Legacy</a>
+    <a href="hi/" class="nav__lang" lang="hi" hreflang="hi">हिन्दी</a>
   </div>
   <a href="#editions" class="nav__cta">Reserve</a>
   <button type="button" class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
@@ -1922,32 +1925,11 @@ section{ position:relative; }
 </section>
 
 
-<!-- ================= COUNTER / ALLOCATION ================= -->
-<section class="counter" id="allocation">
-  <div class="wrap">
-    <div class="section-mark reveal" style="justify-content:center;">
-      <span class="num">VI.</span> The Allocation
-    </div>
-    <h2 class="section-title reveal">A limited edition, <em>literally</em>.</h2>
-    <p class="section-lede reveal reveal--delay-1" style="margin:0 auto;">
-      The Collector's Edition is capped at 2,000 numbered copies, worldwide, forever.
-      Once claimed, a number is never reissued.
-    </p>
-    <div class="counter__plate reveal reveal--delay-2">
-      <div class="counter__label">Copies Remaining</div>
-      <div class="counter__display"><span id="counter-num">1384</span><span class="of">of 2,000</span></div>
-      <p class="counter__caption">Collector's Edition · Phase I allocation</p>
-      <div class="counter__bar"><span id="counter-bar"></span></div>
-    </div>
-  </div>
-</section>
-
-
 <!-- ================= TESTIMONIALS ================= -->
 <section class="theme-light testimonials">
   <div class="wrap">
     <div class="testimonials__head">
-      <div class="section-mark reveal"><span class="num">VII.</span> Critical Praise</div>
+      <div class="section-mark reveal"><span class="num">VI.</span> Critical Praise</div>
       <h2 class="section-title reveal">A heritage archive, disguised as <em>literature</em>.</h2>
     </div>
 
@@ -1983,7 +1965,7 @@ section{ position:relative; }
         </div>
       </div>
       <div class="legacy__body reveal reveal--delay-1">
-        <div class="section-mark"><span class="num">VIII.</span> Cultural Legacy</div>
+        <div class="section-mark"><span class="num">VII.</span> Cultural Legacy</div>
         <h2 class="section-title">For the <em>libraries</em> we hope to leave behind.</h2>
         <p class="legacy__pull">
           “Music fades. The shellac cracks. The radio dies. The page,
@@ -2009,7 +1991,7 @@ section{ position:relative; }
   <div class="wrap">
     <div class="shipping__head">
       <div class="section-mark reveal" style="justify-content:center;">
-        <span class="num">IX.</span> Worldwide Shipping
+        <span class="num">VIII.</span> Worldwide Shipping
       </div>
       <h2 class="section-title reveal">Delivered with the <em>care</em> of an acquisition.</h2>
     </div>
@@ -2063,6 +2045,7 @@ section{ position:relative; }
         <li><a href="#editions">Editions &amp; Pricing</a></li>
         <li><a href="#kindle">Kindle Samplers</a></li>
         <li><a href="#legacy">Cultural Legacy</a></li>
+        <li><a href="hi/" lang="hi" hreflang="hi">हिन्दी</a></li>
       </ul>
     </div>
 
@@ -2143,32 +2126,6 @@ const io = new IntersectionObserver((entries) => {
 
 document.querySelectorAll('.reveal:not(.is-in)').forEach(el => io.observe(el));
 
-/* ---------- live counter (gentle, restrained) ---------- */
-(() => {
-  const numEl = document.getElementById('counter-num');
-  const barEl = document.getElementById('counter-bar');
-  if (!numEl) return;
-
-  // Seed based on calendar day so it drifts naturally without spiking.
-  const TOTAL = 2000;
-  const SEED  = 1384;
-  const day = Math.floor((Date.now() - new Date('2026-05-01').getTime()) / 86400000);
-  let remaining = Math.max(180, SEED - day * 2);
-
-  const paint = () => {
-    numEl.textContent = remaining;
-    barEl.style.width = ((TOTAL - remaining) / TOTAL * 100).toFixed(2) + '%';
-  };
-  paint();
-
-  // very gentle drift while the page is open
-  setInterval(() => {
-    if (Math.random() < 0.18 && remaining > 180) {
-      remaining -= 1;
-      paint();
-    }
-  }, 9000);
-})();
 </script>
 
 </body>
